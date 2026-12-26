@@ -72,8 +72,8 @@
       "ruri"
     ],
     "InternalName": "ruri",
-    "Changelog": "标「测试」的功能还没在游戏里完整跑过。0.1.9.4：新增传承录与秘籍页面，可自动换书和读（测试）；背包清理可指定背包页、排除物品。在城里或批量 10 个以上的制作先回家再做；市场买入按整单计价，选服优先小堆；理符按实际买入价估算收益；辉煌收藏品制作使用食物和药；背包清理也处理订单带来的物品，低价直接丢弃；庆典期结束后自动停止等待；无人岛不在原服时先回原服（测试）。修复收藏品交付选错行、换职业后属性没刷新就开工、精制魔晶石前没下坐骑、Omni 重新加载后识别不到、跨服读条卡死时一直等、订单校验把自己吃掉的食物算作缺少。",
-    "AssemblyVersion": "0.1.9.4",
+    "Changelog": "标「测试」的功能还没在游戏里完整跑过。0.1.9.5：支持新的寻路插件 Navex，装了就用它寻路，没装的照常用 vnavmesh（测试）；只开 Navex 时，任务里少数要跳下平台或走固定直线的步骤可能走不到，会报错停下，同时打开 vnavmesh 就会自动交给它。授权只绑定角色，不再需要机器码，换电脑不用解绑；以前没有单独激活的小号请用自己的角色码激活一次。更换远程口令时会验证旧口令。",
+    "AssemblyVersion": "0.1.9.5",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/KanoNoUta/DalamudPlugins/main/plugins/ruri/icon.png",
@@ -81,6 +81,6 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/KanoNoUta/DalamudPlugins/main/plugins/ruri/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/KanoNoUta/DalamudPlugins/main/plugins/ruri/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1795936751"
+    "LastUpdate": "1798291487"
   }
 ]
