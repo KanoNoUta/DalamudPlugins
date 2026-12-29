@@ -2,7 +2,7 @@
   "Author": "kano",
   "Name": "琉璃的宝石",
   "InternalName": "ruri",
-  "AssemblyVersion": "0.1.9.5",
+  "AssemblyVersion": "0.1.9.6",
   "Description": "微风如歌 随雨低吟 终将抵达 光之所栖",
   "ApplicableVersion": "any",
   "Tags": [
@@ -18,6 +18,6 @@
   "LoadPriority": 0,
   "IconUrl": "https://raw.githubusercontent.com/KanoNoUta/DalamudPlugins/main/plugins/ruri/icon.png",
   "Punchline": "微风如歌 随雨低吟 终将抵达 光之所栖",
-  "Changelog": "标「测试」的功能还没在游戏里完整跑过。0.1.9.5：支持新的寻路插件 Navex，装了就用它寻路，没装的照常用 vnavmesh（测试）；只开 Navex 时，任务里少数要跳下平台或走固定直线的步骤可能走不到，会报错停下，同时打开 vnavmesh 就会自动交给它。授权只绑定角色，不再需要机器码，换电脑不用解绑；以前没有单独激活的小号请用自己的角色码激活一次。更换远程口令时会验证旧口令。",
+  "Changelog": "标「测试」的功能还没在游戏里完整跑过。0.1.9.6：雇员上架、雇员改价和快速跨服改用 Omni Toolbox，不再依赖 DailyRoutines（测试）。上架和改价请更新 Omni Toolbox 到最新版并启用「虚空市场板」。上架直接按别人最低价减 1；没人在卖时按最近成交价；低于商店收购价不上架。用雇员期间会临时关闭 DailyRoutines 的自动雇员作业，结束后自动恢复。",
   "AcceptsFeedback": true
 }
